@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediaBox - Multimedia Player</title>
+    <link rel="stylesheet" href="stayle.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>▶ MediaBox</h2>
+        <p>Aplikasi Pemutar Multimedia</p>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Semua Media dalam Satu Tempat</h1>
+            <p>Putar musik, tampilkan gambar, dan tonton video dengan mudah.</p>
+        </section>
+
+        <div class="content">
+
+            <!-- BAGIAN DAFTAR MEDIA -->
+            <aside class="sidebar">
+                <h2>Perpustakaan Media</h2>
+
+                <label for="fileInput" class="upload-btn">
+                    + Tambahkan Media
+                </label>
+
+                <input
+                    type="file"
+                    id="fileInput"
+                    accept="audio/*,image/*,video/*"
+                    multiple
+                    hidden
+                >
+
+                <div class="filters">
+                    <button class="filter active" data-filter="all">Semua</button>
+                    <button class="filter" data-filter="audio">Audio</button>
+                    <button class="filter" data-filter="image">Gambar</button>
+                    <button class="filter" data-filter="video">Video</button>
+                </div>
+
+                <div id="playlist" class="playlist">
+                    <p class="empty">Belum ada media.</p>
+                </div>
+
+                <button id="clearBtn" class="clear-btn">
+                    Hapus Semua Media
+                </button>
+            </aside>
+
+            <!-- BAGIAN PEMUTAR MEDIA -->
+            <section class="player">
+
+                <div class="player-header">
+                    <div>
+                        <small>NOW PLAYING</small>
+                        <h2 id="mediaTitle">Selamat Datang!</h2>
+                    </div>
+                    <span id="mediaType">MEDIA PLAYER</span>
+                </div>
+
+                <div id="mediaStage" class="media-stage">
+                    <div class="welcome">
+                        <div class="play-icon">▶</div>
+                        <h3>Selamat Datang di MediaBox</h3>
+                        <p>Pilih file multimedia untuk memulai.</p>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <div class="status">
+                        <span id="status">Tidak ada media diputar</span>
+                        <span id="counter">0 / 0</span>
+                    </div>
+
+                    <div class="buttons">
+                        <button id="prevBtn">⏮</button>
+                        <button id="playBtn" class="play-btn">▶</button>
+                        <button id="nextBtn">⏭</button>
+                        <button id="muteBtn">🔊</button>
+                    </div>
+
+                    <div class="progress">
+                        <div id="progressBar"></div>
+                    </div>
+
+                    <div class="time">
+                        <span id="currentTime">0:00</span>
+                        <span id="duration">0:00</span>
+                    </div>
+                </div>
+
+                <div id="dropZone" class="drop-zone">
+                    Seret dan lepaskan file multimedia di sini
+                </div>
+
+            </section>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MediaBox | HTML5, CSS3 & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
